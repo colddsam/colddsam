@@ -458,7 +458,7 @@
     { "date": "2026-11-26", "count": 2 },
     { "date": "2026-11-27", "count": 3 },
     { "date": "2026-11-28", "count": 2 },
-    { "date": "2026-11-29", "count": 0 }
+    { "date": "2026-11-29", "count": 1 }
   ],
   "topRepos": [
     {
@@ -471,11 +471,11 @@
     },
     {
       "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 127
+      "commits": 126
     },
     {
       "name": "colddsam/do-whatever-you-like",
-      "commits": 76
+      "commits": 77
     },
     {
       "name": "colddsam/nextjsportfolio",
@@ -484,12 +484,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-11-28T15:56:44.207Z",
-    "title": "Sooiyan",
-    "artist": "Amit Trivedi, Chinmayi, Arijit Singh",
-    "album": "Guddu Rangeela",
-    "duration": 241102,
-    "cover": "https://i.scdn.co/image/ab67616d00001e028c4fc63bb376d0d3d2b45391"
+    "playedAt": "2026-11-29T12:40:13.467Z",
+    "title": "Closer",
+    "artist": "The Chainsmokers, Halsey",
+    "album": "Closer",
+    "duration": 244960,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02495ce6da9aeb159e94eaa453"
   },
   "projects": [
     {
@@ -573,7 +573,7 @@
       "stars": 1,
       "forks": 1,
       "created": "2026-11-08T11:26:47Z",
-      "pushed": "2026-11-28T08:22:49Z",
+      "pushed": "2026-11-29T12:23:39Z",
       "fork": false,
       "archived": false
     },
@@ -1461,7 +1461,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-11-29T00:46:43Z",
+      "pushed": "2026-11-29T06:49:42Z",
       "fork": false,
       "archived": false
     },
