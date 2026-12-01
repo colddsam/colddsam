@@ -486,12 +486,12 @@
   ],
   "spotify": {
     "playing": false,
-    "progress": 84091,
-    "title": "Wake Me Up",
-    "artist": "Avicii",
-    "album": "True",
-    "duration": 247426,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02e14f11f796cef9f9a82691a7"
+    "playedAt": "2026-12-01T08:37:18.556Z",
+    "title": "Lonely",
+    "artist": "Akon",
+    "album": "Trouble Deluxe Edition",
+    "duration": 235800,
+    "cover": "https://i.scdn.co/image/ab67616d00001e026ec7ab30397ea37295340a41"
   },
   "projects": [
     {
@@ -1463,7 +1463,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-01T08:19:59Z",
+      "pushed": "2026-12-01T08:20:28Z",
       "fork": false,
       "archived": false
     },
