@@ -42,6 +42,6 @@
   <g class="rise" style="animation-delay:0.5s"><text class="m" x="148" y="150" font-size="15">Avicii</text></g>
   <g class="fade" style="animation-delay:0.6s"><text class="m" x="148" y="174" font-size="11" letter-spacing="1.25" opacity="0.6">TRUE</text></g>
   <rect class="ink" x="148" y="190" width="464" height="2" opacity="0.15"/>
-  <rect class="ink grow" x="148" y="190" width="63.6" height="2" style="animation-delay:.6s"/>
-  <g class="fade" style="animation-delay:0.8s"><text class="m" x="148" y="210" font-size="10" letter-spacing="1">0:33</text><text class="m" x="612" y="210" font-size="10" letter-spacing="1" text-anchor="end">4:07</text></g>
+  <rect class="ink grow" x="148" y="190" width="157.7" height="2" style="animation-delay:.6s"/>
+  <g class="fade" style="animation-delay:0.8s"><text class="m" x="148" y="210" font-size="10" letter-spacing="1">1:24</text><text class="m" x="612" y="210" font-size="10" letter-spacing="1" text-anchor="end">4:07</text></g>
 </svg>
