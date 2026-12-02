@@ -460,7 +460,8 @@
     { "date": "2026-11-28", "count": 2 },
     { "date": "2026-11-29", "count": 2 },
     { "date": "2026-11-30", "count": 0 },
-    { "date": "2026-12-01", "count": 0 }
+    { "date": "2026-12-01", "count": 0 },
+    { "date": "2026-12-02", "count": 0 }
   ],
   "topRepos": [
     {
@@ -486,12 +487,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-01T09:26:41.781Z",
-    "title": "No Lie",
-    "artist": "Sean Paul, Dua Lipa",
-    "album": "Mad Love The Prequel",
-    "duration": 221176,
-    "cover": "https://i.scdn.co/image/ab67616d00001e022d564195ed3dd7b70d64862c"
+    "playedAt": "2026-12-01T16:48:18.444Z",
+    "title": "I Wanna Be Yours",
+    "artist": "Arctic Monkeys",
+    "album": "AM",
+    "duration": 183956,
+    "cover": "https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163"
   },
   "projects": [
     {
@@ -548,7 +549,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 43
+      "downloads": 42
     }
   ],
   "glance": {
@@ -1463,7 +1464,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-01T08:20:28Z",
+      "pushed": "2026-12-01T12:04:56Z",
       "fork": false,
       "archived": false
     },
