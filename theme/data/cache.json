@@ -460,21 +460,17 @@
     { "date": "2026-11-28", "count": 2 },
     { "date": "2026-11-29", "count": 2 },
     { "date": "2026-11-30", "count": 0 },
-    { "date": "2026-12-01", "count": 0 },
-    { "date": "2026-12-02", "count": 0 }
+    { "date": "2026-12-01", "count": 1 },
+    { "date": "2026-12-02", "count": 3 }
   ],
   "topRepos": [
     {
       "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
+      "commits": 204
     },
     {
       "name": "colddsam/coldscout",
       "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -483,6 +479,10 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
@@ -555,11 +555,46 @@
   "glance": {
     "created": "2021-09-10T19:28:11Z",
     "followers": 5,
-    "repos": 58,
+    "repos": 59,
     "stars": 11,
     "forks": 12
   },
   "repos": [
+    {
+      "full": "colddsam/mine-folio",
+      "name": "mine-folio",
+      "description": "An interactive 3D Minecraft-inspired voxel portfolio built with Next.js 16, React Three Fiber, GSAP, Lenis, and procedural WebAudio — where scrolling is digging from sky (Y=64) to bedrock (Y=-64).",
+      "homepage": "https://www.colddsam.com/",
+      "language": "TypeScript",
+      "topics": [
+        "3d-web",
+        "creative-coding",
+        "developer-portfolio",
+        "gsap",
+        "interactive",
+        "lenis",
+        "minecraft",
+        "nextjs",
+        "open-source",
+        "pixel-art",
+        "portfolio",
+        "procedural-audio",
+        "react",
+        "react-three-fiber",
+        "tailwindcss",
+        "threejs",
+        "typescript",
+        "voxel",
+        "webaudio",
+        "webgl"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "created": "2026-12-02T15:17:21Z",
+      "pushed": "2026-12-02T15:20:55Z",
+      "fork": false,
+      "archived": false
+    },
     {
       "full": "colddsam/do-whatever-you-like",
       "name": "do-whatever-you-like",
@@ -1464,7 +1499,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-02T14:47:10Z",
+      "pushed": "2026-12-02T14:53:55Z",
       "fork": false,
       "archived": false
     },
