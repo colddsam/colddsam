@@ -488,13 +488,13 @@
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 162206,
-    "title": "Khayaal",
-    "artist": "Abhijeet Srivastava, Prateeksha Srivastava",
-    "album": "Khayaal",
-    "duration": 162206,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0290075bd5397ad77813161fe9"
+    "playing": false,
+    "playedAt": "2026-12-04T14:19:51.748Z",
+    "title": "Andaaz e Karam",
+    "artist": "Madhur Sharma, Moin, ER",
+    "album": "Andaaz e Karam",
+    "duration": 437679,
+    "cover": "https://i.scdn.co/image/ab67616d00001e029e012a63ed996813dff3435e"
   },
   "projects": [
     {
