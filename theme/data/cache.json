@@ -1,6 +1,20 @@
 {
   "activity": [
     {
+      "id": "29128584811",
+      "repo": "colddsam/mine-folio",
+      "kind": "PUSH",
+      "text": "Pushed to colddsam/mine-folio",
+      "url": "https://github.com/colddsam/mine-folio/commits"
+    },
+    {
+      "id": "29100101025",
+      "repo": "colddsam/mine-folio",
+      "kind": "PUSH",
+      "text": "Pushed to colddsam/mine-folio",
+      "url": "https://github.com/colddsam/mine-folio/commits"
+    },
+    {
       "id": "29054041793",
       "repo": "colddsam/mine-folio",
       "kind": "PUSH",
@@ -51,20 +65,6 @@
     },
     {
       "id": "28471036309",
-      "repo": "colddsam/do-whatever-you-like",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/do-whatever-you-like",
-      "url": "https://github.com/colddsam/do-whatever-you-like/commits"
-    },
-    {
-      "id": "28276000480",
-      "repo": "colddsam/do-whatever-you-like",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/do-whatever-you-like",
-      "url": "https://github.com/colddsam/do-whatever-you-like/commits"
-    },
-    {
-      "id": "28156864623",
       "repo": "colddsam/do-whatever-you-like",
       "kind": "PUSH",
       "text": "Pushed to colddsam/do-whatever-you-like",
@@ -467,24 +467,24 @@
   ],
   "topRepos": [
     {
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 276
+    },
+    {
+      "name": "colddsam/coldscout",
+      "commits": 174
+    },
+    {
+      "name": "colddsam/POTD-solution-for-LeetCode",
+      "commits": 125
+    },
+    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
-      "name": "colddsam/coldscout",
-      "commits": 49
-    },
-    {
-      "name": "colddsam/portfolio",
-      "commits": 25
-    },
-    {
-      "name": "colddsam/ecommerce-automation",
-      "commits": 23
-    },
-    {
-      "name": "colddsam/Blog-Automation",
-      "commits": 18
+      "name": "colddsam/nextjsportfolio",
+      "commits": 46
     }
   ],
   "spotify": {
@@ -551,7 +551,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 48
+      "downloads": 45
     }
   ],
   "glance": {
@@ -1501,7 +1501,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-03T20:16:20Z",
+      "pushed": "2026-12-04T17:22:38Z",
       "fork": false,
       "archived": false
     },
