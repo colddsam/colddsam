@@ -489,8 +489,8 @@
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 416330,
+    "playing": false,
+    "playedAt": "2026-12-05T06:11:24.557Z",
     "title": "Andaaz e Karam",
     "artist": "Madhur Sharma, Moin, ER",
     "album": "Andaaz e Karam",
