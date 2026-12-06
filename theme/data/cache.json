@@ -463,15 +463,11 @@
   "topRepos": [
     {
       "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
+      "commits": 204
     },
     {
       "name": "colddsam/coldscout",
       "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -480,6 +476,10 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
@@ -546,7 +546,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 48
+      "downloads": 50
     }
   ],
   "glance": {
@@ -1496,7 +1496,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-06T01:07:43Z",
+      "pushed": "2026-12-06T13:51:41Z",
       "fork": false,
       "archived": false
     },
