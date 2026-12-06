@@ -540,7 +540,7 @@
       "name": "localstore",
       "version": "0.2.1",
       "summary": "LocalStore is a Python library that provides various operations on a local database of products, which can be used to store and manage information about items in a local store inventory and it also give mobility to create an local API for the database. Besides this it can convert CSV file to json.",
-      "downloads": 16
+      "downloads": 18
     },
     {
       "name": "trending-products",
@@ -1496,7 +1496,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-05T23:51:12Z",
+      "pushed": "2026-12-06T01:07:43Z",
       "fork": false,
       "archived": false
     },
