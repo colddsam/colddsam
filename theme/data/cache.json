@@ -464,12 +464,12 @@
   ],
   "topRepos": [
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 204
-    },
-    {
       "name": "colddsam/coldscout",
       "commits": 174
+    },
+    {
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 104
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -486,12 +486,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-07T13:02:45.351Z",
-    "title": "Jo Tum Mere Ho",
-    "artist": "Anuv Jain",
-    "album": "Jo Tum Mere Ho",
-    "duration": 251813,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0272a77d038887cdc425f5ee55"
+    "playedAt": "2026-12-08T02:49:56.642Z",
+    "title": "Maine Khud Ko",
+    "artist": "Mustafa Zahid",
+    "album": "Ragini Mms 2",
+    "duration": 329072,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0287b32c2a464cd54ec95d301e"
   },
   "projects": [
     {
@@ -1498,7 +1498,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-07T14:03:55Z",
+      "pushed": "2026-12-08T05:56:09Z",
       "fork": false,
       "archived": false
     },
