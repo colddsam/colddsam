@@ -465,12 +465,16 @@
   ],
   "topRepos": [
     {
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 276
+    },
+    {
       "name": "colddsam/coldscout",
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 104
+      "name": "colddsam/POTD-solution-for-LeetCode",
+      "commits": 125
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -479,20 +483,16 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
-    },
-    {
-      "name": "colddsam/portfolio",
-      "commits": 25
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-08T13:26:55.495Z",
-    "title": "Gul",
-    "artist": "Anuv Jain",
-    "album": "Gul",
-    "duration": 217250,
-    "cover": "https://i.scdn.co/image/ab67616d00001e024cdf85ea439ad82b1b0a69ea"
+    "playedAt": "2026-12-08T13:31:44.589Z",
+    "title": "Sahiba",
+    "artist": "Jasleen Royal, Stebin Ben, Vijay Deverakonda, Radhikka Madan, Priya Saraiya, Aditya Sharma",
+    "album": "Sahiba",
+    "duration": 217148,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02eb2d8a0e6f6f4626af5f66f7"
   },
   "projects": [
     {
@@ -1499,7 +1499,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-09T03:15:38Z",
+      "pushed": "2026-12-09T03:35:12Z",
       "fork": false,
       "archived": false
     },
