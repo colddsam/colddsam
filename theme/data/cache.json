@@ -466,15 +466,11 @@
   "topRepos": [
     {
       "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
+      "commits": 204
     },
     {
       "name": "colddsam/coldscout",
       "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -483,16 +479,20 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-09T11:00:16.610Z",
-    "title": "Tere Bina",
-    "artist": "A.R. Rahman, Chinmayi, Murtuza Khan, Qadir Khan",
-    "album": "Guru (Original Motion Picture Soundtrack)",
-    "duration": 309640,
-    "cover": "https://i.scdn.co/image/ab67616d00001e020504fdf58bae8cd52dd13047"
+    "playedAt": "2026-12-09T14:15:31.064Z",
+    "title": "Samjho Na",
+    "artist": "Aditya Rikhari",
+    "album": "Samjho Na",
+    "duration": 172408,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0261589325f2ee1797c6527512"
   },
   "projects": [
     {
@@ -549,7 +549,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 48
+      "downloads": 50
     }
   ],
   "glance": {
@@ -1499,7 +1499,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-09T03:35:12Z",
+      "pushed": "2026-12-09T13:31:26Z",
       "fork": false,
       "archived": false
     },
