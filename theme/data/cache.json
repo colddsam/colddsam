@@ -460,20 +460,17 @@
     { "date": "2026-12-05", "count": 0 },
     { "date": "2026-12-06", "count": 0 },
     { "date": "2026-12-07", "count": 0 },
-    { "date": "2026-12-08", "count": 0 }
+    { "date": "2026-12-08", "count": 0 },
+    { "date": "2026-12-09", "count": 0 }
   ],
   "topRepos": [
-    {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
-    },
     {
       "name": "colddsam/coldscout",
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 104
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -482,6 +479,10 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
@@ -536,13 +537,13 @@
       "name": "modeyolo",
       "version": "0.2.5",
       "summary": "ModeYOLO is a versatile Python package designed for efficient color space transformations and simplified dataset modification for deep learning applications. Seamlessly integrating into your workflow, this package empowers users to effortlessly perform diverse color operations and streamline the creation of modified datasets, enhancing the flexibility and convenience of machine learning model training processes.",
-      "downloads": 68
+      "downloads": 67
     },
     {
       "name": "localstore",
       "version": "0.2.1",
       "summary": "LocalStore is a Python library that provides various operations on a local database of products, which can be used to store and manage information about items in a local store inventory and it also give mobility to create an local API for the database. Besides this it can convert CSV file to json.",
-      "downloads": 20
+      "downloads": 18
     },
     {
       "name": "trending-products",
@@ -1498,7 +1499,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-08T15:20:28Z",
+      "pushed": "2026-12-09T03:07:27Z",
       "fork": false,
       "archived": false
     },
