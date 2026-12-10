@@ -474,26 +474,26 @@
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
-    },
-    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
-    "playing": false,
-    "progress": 47334,
-    "title": "Tere Sang Yaara",
-    "artist": "Atif Aslam, Manoj Muntashir",
-    "album": "Rustom (Original Motion Picture Soundtrack)",
-    "duration": 286380,
-    "cover": "https://i.scdn.co/image/ab67616d00001e023a2753349e18d67b45e5b24d"
+    "playing": true,
+    "progress": 143158,
+    "title": "Jab Tak (Redux)",
+    "artist": "Armaan Malik, Amaal Mallik, Manoj Muntashir",
+    "album": "M.S.Dhoni - The Untold Story",
+    "duration": 218723,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0202dde7bfff94df00c8b76eb4"
   },
   "projects": [
     {
@@ -1500,7 +1500,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-10T07:17:19Z",
+      "pushed": "2026-12-10T07:21:32Z",
       "fork": false,
       "archived": false
     },
