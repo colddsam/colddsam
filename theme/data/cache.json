@@ -474,26 +474,26 @@
       "commits": 174
     },
     {
+      "name": "colddsam/POTD-solution-for-LeetCode",
+      "commits": 125
+    },
+    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
-    },
-    {
-      "name": "colddsam/portfolio",
-      "commits": 25
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 143158,
-    "title": "Jab Tak (Redux)",
-    "artist": "Armaan Malik, Amaal Mallik, Manoj Muntashir",
-    "album": "M.S.Dhoni - The Untold Story",
-    "duration": 218723,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0202dde7bfff94df00c8b76eb4"
+    "playing": false,
+    "playedAt": "2026-12-10T12:02:37.527Z",
+    "title": "Khayaal",
+    "artist": "Bharat Chandak",
+    "album": "I-Popstar: Vol. 2 | Episode 16",
+    "duration": 174679,
+    "cover": "https://i.scdn.co/image/ab67616d00001e027043f1d0177c3290976cb7fd"
   },
   "projects": [
     {
@@ -550,7 +550,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 50
+      "downloads": 53
     }
   ],
   "glance": {
@@ -1500,7 +1500,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-10T07:21:32Z",
+      "pushed": "2026-12-10T08:30:35Z",
       "fork": false,
       "archived": false
     },
