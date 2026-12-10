@@ -487,13 +487,13 @@
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 113153,
-    "title": "Tu Hi Mera",
-    "artist": "Pritam, Shafqat Amanat Ali, Sayeed Quadri",
-    "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-    "duration": 272973,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0271da5e89467bd75d2ed9f1fa"
+    "playing": false,
+    "progress": 47334,
+    "title": "Tere Sang Yaara",
+    "artist": "Atif Aslam, Manoj Muntashir",
+    "album": "Rustom (Original Motion Picture Soundtrack)",
+    "duration": 286380,
+    "cover": "https://i.scdn.co/image/ab67616d00001e023a2753349e18d67b45e5b24d"
   },
   "projects": [
     {
@@ -1500,7 +1500,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-10T07:16:46Z",
+      "pushed": "2026-12-10T07:17:19Z",
       "fork": false,
       "archived": false
     },
