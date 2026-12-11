@@ -468,11 +468,15 @@
   "topRepos": [
     {
       "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 204
+      "commits": 276
     },
     {
       "name": "colddsam/coldscout",
       "commits": 174
+    },
+    {
+      "name": "colddsam/POTD-solution-for-LeetCode",
+      "commits": 125
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -481,20 +485,16 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
-    },
-    {
-      "name": "colddsam/portfolio",
-      "commits": 25
     }
   ],
   "spotify": {
     "playing": true,
-    "progress": 157449,
-    "title": "Saiyaan",
-    "artist": "Aviraj Singh",
-    "album": "Saiyaan",
-    "duration": 181798,
-    "cover": "https://i.scdn.co/image/ab67616d00001e023be61b2feb3981f0707b22fa"
+    "progress": 62517,
+    "title": "Kaise Ab Kahein Acoustic",
+    "artist": "Gaurav Chatterji, Hansika Pareek, Aasa Singh, Pratik Gangavane",
+    "album": "Gutar Gu (Music From The Original TV Series)",
+    "duration": 125333,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02bf573efcd9110b0b452e4109"
   },
   "projects": [
     {
@@ -1501,7 +1501,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-11T08:47:48Z",
+      "pushed": "2026-12-11T08:48:20Z",
       "fork": false,
       "archived": false
     },
