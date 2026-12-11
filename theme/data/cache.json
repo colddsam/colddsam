@@ -489,12 +489,12 @@
   ],
   "spotify": {
     "playing": true,
-    "progress": 62517,
-    "title": "Kaise Ab Kahein Acoustic",
-    "artist": "Gaurav Chatterji, Hansika Pareek, Aasa Singh, Pratik Gangavane",
-    "album": "Gutar Gu (Music From The Original TV Series)",
-    "duration": 125333,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02bf573efcd9110b0b452e4109"
+    "progress": 4116,
+    "title": "Jaane Na Tu (From \"UR Debut\")",
+    "artist": "Bhoomi, Naaz, Saaheal",
+    "album": "Almost Loved (From \"UR Debut\")",
+    "duration": 190129,
+    "cover": "https://i.scdn.co/image/ab67616d00001e029c48b0d8679bc2995e42e6c7"
   },
   "projects": [
     {
@@ -1501,7 +1501,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-11T08:48:20Z",
+      "pushed": "2026-12-11T08:54:35Z",
       "fork": false,
       "archived": false
     },
