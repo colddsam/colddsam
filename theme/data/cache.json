@@ -489,12 +489,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-11T09:02:51.950Z",
-    "title": "Toota Rahunga",
-    "artist": "Garvit - Priyansh, Garvit Soni, Priyansh Srivastava, Aniket Shukla",
-    "album": "Musafir Cafe (Songs from the Netflix Series)",
-    "duration": 244030,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02423045e190b667abb5d2b748"
+    "progress": 141579,
+    "title": "Jaan Ho Meri",
+    "artist": "The Realfreedom",
+    "album": "Jaan Ho Meri",
+    "duration": 153255,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0246a8b70d440a16cdc70e3c76"
   },
   "projects": [
     {
