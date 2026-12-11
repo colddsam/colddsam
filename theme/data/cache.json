@@ -488,13 +488,13 @@
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 4116,
-    "title": "Jaane Na Tu (From \"UR Debut\")",
-    "artist": "Bhoomi, Naaz, Saaheal",
-    "album": "Almost Loved (From \"UR Debut\")",
-    "duration": 190129,
-    "cover": "https://i.scdn.co/image/ab67616d00001e029c48b0d8679bc2995e42e6c7"
+    "playing": false,
+    "playedAt": "2026-12-11T09:02:51.950Z",
+    "title": "Toota Rahunga",
+    "artist": "Garvit - Priyansh, Garvit Soni, Priyansh Srivastava, Aniket Shukla",
+    "album": "Musafir Cafe (Songs from the Netflix Series)",
+    "duration": 244030,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02423045e190b667abb5d2b748"
   },
   "projects": [
     {
@@ -1501,7 +1501,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-11T08:54:35Z",
+      "pushed": "2026-12-11T09:02:48Z",
       "fork": false,
       "archived": false
     },
