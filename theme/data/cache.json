@@ -468,12 +468,16 @@
   ],
   "topRepos": [
     {
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 276
+    },
+    {
       "name": "colddsam/coldscout",
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 104
+      "name": "colddsam/POTD-solution-for-LeetCode",
+      "commits": 125
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -482,15 +486,11 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
-    },
-    {
-      "name": "colddsam/portfolio",
-      "commits": 25
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-11T18:16:58.291Z",
+    "playedAt": "2026-12-12T04:05:25.411Z",
     "title": "snowfall (Slowed + Reverb)",
     "artist": "Øneheart, reidenshi",
     "album": "snowfall (Slowed + Reverb)",
@@ -1502,7 +1502,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-12T04:02:20Z",
+      "pushed": "2026-12-12T09:02:58Z",
       "fork": false,
       "archived": false
     },
