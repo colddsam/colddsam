@@ -463,20 +463,17 @@
     { "date": "2026-12-08", "count": 0 },
     { "date": "2026-12-09", "count": 0 },
     { "date": "2026-12-10", "count": 0 },
-    { "date": "2026-12-11", "count": 0 }
+    { "date": "2026-12-11", "count": 0 },
+    { "date": "2026-12-12", "count": 0 }
   ],
   "topRepos": [
-    {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
-    },
     {
       "name": "colddsam/coldscout",
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 104
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -485,16 +482,20 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-11T18:15:25.968Z",
-    "title": "Space",
-    "artist": "French Fuse",
-    "album": "Fusing keys and frequencies (vol.1)",
-    "duration": 184615,
-    "cover": "https://i.scdn.co/image/ab67616d00001e020d374488ecc22bc9f676c180"
+    "playedAt": "2026-12-11T18:16:58.291Z",
+    "title": "snowfall (Slowed + Reverb)",
+    "artist": "Øneheart, reidenshi",
+    "album": "snowfall (Slowed + Reverb)",
+    "duration": 150660,
+    "cover": "https://i.scdn.co/image/ab67616d00001e021f174c80242142ad9306df3b"
   },
   "projects": [
     {
@@ -539,19 +540,19 @@
       "name": "modeyolo",
       "version": "0.2.5",
       "summary": "ModeYOLO is a versatile Python package designed for efficient color space transformations and simplified dataset modification for deep learning applications. Seamlessly integrating into your workflow, this package empowers users to effortlessly perform diverse color operations and streamline the creation of modified datasets, enhancing the flexibility and convenience of machine learning model training processes.",
-      "downloads": 76
+      "downloads": 78
     },
     {
       "name": "localstore",
       "version": "0.2.1",
       "summary": "LocalStore is a Python library that provides various operations on a local database of products, which can be used to store and manage information about items in a local store inventory and it also give mobility to create an local API for the database. Besides this it can convert CSV file to json.",
-      "downloads": 18
+      "downloads": 15
     },
     {
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 53
+      "downloads": 57
     }
   ],
   "glance": {
@@ -1501,7 +1502,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-11T09:02:48Z",
+      "pushed": "2026-12-12T04:02:20Z",
       "fork": false,
       "archived": false
     },
