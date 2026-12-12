@@ -489,12 +489,12 @@
   ],
   "spotify": {
     "playing": false,
-    "progress": 141579,
-    "title": "Jaan Ho Meri",
-    "artist": "The Realfreedom",
-    "album": "Jaan Ho Meri",
-    "duration": 153255,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0246a8b70d440a16cdc70e3c76"
+    "playedAt": "2026-12-11T18:15:25.968Z",
+    "title": "Space",
+    "artist": "French Fuse",
+    "album": "Fusing keys and frequencies (vol.1)",
+    "duration": 184615,
+    "cover": "https://i.scdn.co/image/ab67616d00001e020d374488ecc22bc9f676c180"
   },
   "projects": [
     {
