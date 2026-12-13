@@ -484,12 +484,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-12T11:03:14.845Z",
-    "title": "Valzer d'Inverno - Slowed & Reverb",
-    "artist": "Andrea Vanzo",
-    "album": "Valzer d'Inverno (Slowed & Reverb)",
-    "duration": 161132,
-    "cover": "https://i.scdn.co/image/ab67616d00001e022689676b60b1d9bafabafa8a"
+    "playedAt": "2026-12-13T11:23:00.919Z",
+    "title": "Afsana",
+    "artist": "Niyam",
+    "album": "Afsana",
+    "duration": 185649,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02a6579a7773991115a2636e01"
   },
   "projects": [
     {
@@ -1496,7 +1496,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-13T07:19:33Z",
+      "pushed": "2026-12-13T08:06:42Z",
       "fork": false,
       "archived": false
     },
