@@ -463,34 +463,34 @@
   ],
   "topRepos": [
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
-    },
-    {
       "name": "colddsam/coldscout",
-      "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
+      "commits": 149
     },
     {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
-      "name": "colddsam/nextjsportfolio",
-      "commits": 46
+      "name": "colddsam/portfolio",
+      "commits": 25
+    },
+    {
+      "name": "colddsam/ecommerce-automation",
+      "commits": 23
+    },
+    {
+      "name": "colddsam/Blog-Automation",
+      "commits": 18
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-13T13:31:50.659Z",
-    "title": "Mile Jo Sukoon",
-    "artist": "KhoslaRaghu",
-    "album": "Mile Jo Sukoon",
-    "duration": 256000,
-    "cover": "https://i.scdn.co/image/ab67616d00001e027ba1279a84a832061e62d1c8"
+    "playedAt": "2026-12-14T05:56:21.737Z",
+    "title": "Aaj Kal",
+    "artist": "OutStation",
+    "album": "You Are Now Heading: OutStation",
+    "duration": 157922,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02526cfac8f8611e98b178cefa"
   },
   "projects": [
     {
@@ -547,7 +547,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 64
+      "downloads": 78
     }
   ],
   "glance": {
@@ -1497,7 +1497,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-14T00:05:06Z",
+      "pushed": "2026-12-14T07:18:44Z",
       "fork": false,
       "archived": false
     },
