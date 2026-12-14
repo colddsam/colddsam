@@ -463,34 +463,34 @@
   ],
   "topRepos": [
     {
-      "name": "colddsam/do-whatever-you-like",
-      "commits": 78
-    },
-    {
-      "name": "colddsam/coldscout",
-      "commits": 49
-    },
-    {
-      "name": "colddsam/portfolio",
-      "commits": 25
-    },
-    {
       "name": "colddsam/ecommerce-automation",
       "commits": 23
     },
     {
       "name": "colddsam/Blog-Automation",
       "commits": 18
+    },
+    {
+      "name": "harshaldhumse7/Fake-News-Detection",
+      "commits": 17
+    },
+    {
+      "name": "colddsam/Speech2Text-Converter",
+      "commits": 13
+    },
+    {
+      "name": "colddsam/Device-Fault-detection",
+      "commits": 11
     }
   ],
   "spotify": {
-    "playing": false,
-    "playedAt": "2026-12-14T05:56:21.737Z",
-    "title": "Aaj Kal",
-    "artist": "OutStation",
-    "album": "You Are Now Heading: OutStation",
-    "duration": 157922,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02526cfac8f8611e98b178cefa"
+    "playing": true,
+    "progress": 56827,
+    "title": "Zulfein",
+    "artist": "Mehul Mahesh, Dj AYnik",
+    "album": "Zulfein",
+    "duration": 198831,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0224cf458ef905402e43dacb7e"
   },
   "projects": [
     {
@@ -1497,7 +1497,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-14T07:19:14Z",
+      "pushed": "2026-12-14T07:33:58Z",
       "fork": false,
       "archived": false
     },
