@@ -465,33 +465,33 @@
   "topRepos": [
     {
       "name": "colddsam/coldscout",
-      "commits": 149
+      "commits": 174
+    },
+    {
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 104
     },
     {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
+      "name": "colddsam/nextjsportfolio",
+      "commits": 46
+    },
+    {
       "name": "colddsam/portfolio",
       "commits": 25
-    },
-    {
-      "name": "colddsam/ecommerce-automation",
-      "commits": 23
-    },
-    {
-      "name": "colddsam/Blog-Automation",
-      "commits": 18
     }
   ],
   "spotify": {
     "playing": false,
-    "progress": 71870,
-    "title": "everything works out in the end",
-    "artist": "Luke Willies",
-    "album": "everything works out in the end",
-    "duration": 205296,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02de863ba28f20282ed22b7c85"
+    "playedAt": "2026-12-15T13:30:39.475Z",
+    "title": "Into The Woods",
+    "artist": "Joel Sunny",
+    "album": "Into The Woods",
+    "duration": 252363,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02b4d4a496629178f2c55af5fa"
   },
   "projects": [
     {
@@ -1498,7 +1498,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-15T13:36:44Z",
+      "pushed": "2026-12-15T13:37:17Z",
       "fork": false,
       "archived": false
     },
