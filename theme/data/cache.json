@@ -459,38 +459,39 @@
     { "date": "2026-12-11", "count": 0 },
     { "date": "2026-12-12", "count": 0 },
     { "date": "2026-12-13", "count": 0 },
-    { "date": "2026-12-14", "count": 0 }
+    { "date": "2026-12-14", "count": 0 },
+    { "date": "2026-12-15", "count": 0 }
   ],
   "topRepos": [
     {
-      "name": "colddsam/ecommerce-automation",
-      "commits": 23
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 276
     },
     {
-      "name": "colddsam/Blog-Automation",
-      "commits": 18
+      "name": "colddsam/coldscout",
+      "commits": 174
     },
     {
-      "name": "harshaldhumse7/Fake-News-Detection",
-      "commits": 17
+      "name": "colddsam/POTD-solution-for-LeetCode",
+      "commits": 125
     },
     {
-      "name": "colddsam/Speech2Text-Converter",
-      "commits": 13
+      "name": "colddsam/do-whatever-you-like",
+      "commits": 78
     },
     {
-      "name": "colddsam/Device-Fault-detection",
-      "commits": 11
+      "name": "colddsam/nextjsportfolio",
+      "commits": 46
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 168185,
-    "title": "Tareefan",
-    "artist": "QARAN, Badshah",
-    "album": "Veere Di Wedding (Original Motion Picture Soundtrack)",
-    "duration": 186122,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0266ccf0cab8bd89c0fd69c314"
+    "playing": false,
+    "playedAt": "2026-12-14T16:53:57.789Z",
+    "title": "KTHY",
+    "artist": "OutStation",
+    "album": "You Are Now Heading: OutStation",
+    "duration": 176896,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02526cfac8f8611e98b178cefa"
   },
   "projects": [
     {
@@ -1497,7 +1498,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-14T07:33:58Z",
+      "pushed": "2026-12-14T14:47:01Z",
       "fork": false,
       "archived": false
     },
