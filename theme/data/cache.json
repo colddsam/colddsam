@@ -486,12 +486,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-14T16:53:57.789Z",
-    "title": "KTHY",
-    "artist": "OutStation",
-    "album": "You Are Now Heading: OutStation",
-    "duration": 176896,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02526cfac8f8611e98b178cefa"
+    "progress": 206117,
+    "title": "Only Mine",
+    "artist": "Darshan Raval, Siddharth Amit Bhavsar, Youngveer",
+    "album": "Only Mine",
+    "duration": 281142,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0218eb0ef68ccb1a6ad57b46a6"
   },
   "projects": [
     {
