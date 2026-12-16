@@ -465,16 +465,12 @@
   ],
   "topRepos": [
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
-    },
-    {
       "name": "colddsam/coldscout",
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 104
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -483,16 +479,20 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-16T08:37:24.579Z",
-    "title": "Bekhudi (From \"Teraa Surroor\")",
-    "artist": "Darshan Raval, Aditi Singh Sharma",
-    "album": "Himesh Reshammiya - All Time Hits",
-    "duration": 347809,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02adaf3e3a068fc2d10e227ca9"
+    "playedAt": "2026-12-16T14:22:17.008Z",
+    "title": "Tum Se",
+    "artist": "OutStation",
+    "album": "You Are Now Heading: OutStation",
+    "duration": 232875,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02526cfac8f8611e98b178cefa"
   },
   "projects": [
     {
@@ -549,7 +549,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 78
+      "downloads": 79
     }
   ],
   "glance": {
@@ -1499,7 +1499,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-16T08:22:27Z",
+      "pushed": "2026-12-16T08:58:36Z",
       "fork": false,
       "archived": false
     },
