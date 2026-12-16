@@ -473,26 +473,26 @@
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
-    },
-    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
-    "playing": false,
-    "playedAt": "2026-12-15T13:39:43.275Z",
-    "title": "everything works out in the end",
-    "artist": "Luke Willies",
-    "album": "everything works out in the end",
-    "duration": 205296,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02de863ba28f20282ed22b7c85"
+    "playing": true,
+    "progress": 35283,
+    "title": "Ehsaas",
+    "artist": "Faheem Abdullah, Duha Shah, Vaibhav Pani, Hyder Dar",
+    "album": "Ehsaas",
+    "duration": 233000,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02e80fd38e3f7025158e40a3ae"
   },
   "projects": [
     {
@@ -537,13 +537,13 @@
       "name": "modeyolo",
       "version": "0.2.5",
       "summary": "ModeYOLO is a versatile Python package designed for efficient color space transformations and simplified dataset modification for deep learning applications. Seamlessly integrating into your workflow, this package empowers users to effortlessly perform diverse color operations and streamline the creation of modified datasets, enhancing the flexibility and convenience of machine learning model training processes.",
-      "downloads": 78
+      "downloads": 95
     },
     {
       "name": "localstore",
       "version": "0.2.1",
       "summary": "LocalStore is a Python library that provides various operations on a local database of products, which can be used to store and manage information about items in a local store inventory and it also give mobility to create an local API for the database. Besides this it can convert CSV file to json.",
-      "downloads": 16
+      "downloads": 22
     },
     {
       "name": "trending-products",
@@ -1499,7 +1499,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-15T14:46:29Z",
+      "pushed": "2026-12-16T08:18:00Z",
       "fork": false,
       "archived": false
     },
