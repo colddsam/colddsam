@@ -465,29 +465,29 @@
   ],
   "topRepos": [
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
-    },
-    {
       "name": "colddsam/coldscout",
-      "commits": 174
+      "commits": 149
     },
     {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
-      "name": "colddsam/nextjsportfolio",
-      "commits": 46
-    },
-    {
       "name": "colddsam/portfolio",
       "commits": 25
+    },
+    {
+      "name": "colddsam/ecommerce-automation",
+      "commits": 23
+    },
+    {
+      "name": "colddsam/Blog-Automation",
+      "commits": 18
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 35283,
+    "playing": false,
+    "progress": 219006,
     "title": "Ehsaas",
     "artist": "Faheem Abdullah, Duha Shah, Vaibhav Pani, Hyder Dar",
     "album": "Ehsaas",
@@ -1499,7 +1499,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-16T08:18:00Z",
+      "pushed": "2026-12-16T08:18:31Z",
       "fork": false,
       "archived": false
     },
