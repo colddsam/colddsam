@@ -550,7 +550,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 79
+      "downloads": 85
     }
   ],
   "glance": {
@@ -1500,7 +1500,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-17T00:59:54Z",
+      "pushed": "2026-12-17T10:26:47Z",
       "fork": false,
       "archived": false
     },
