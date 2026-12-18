@@ -467,34 +467,34 @@
   ],
   "topRepos": [
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
-    },
-    {
-      "name": "colddsam/coldscout",
-      "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
-    },
-    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
-      "name": "colddsam/nextjsportfolio",
-      "commits": 46
+      "name": "colddsam/coldscout",
+      "commits": 49
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
+    },
+    {
+      "name": "colddsam/ecommerce-automation",
+      "commits": 23
+    },
+    {
+      "name": "colddsam/Blog-Automation",
+      "commits": 18
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-17T15:44:28.614Z",
-    "title": "Dhoonde Akhiyaan - From \"Jabariya Jodi\"",
-    "artist": "Yasser Desai, Altamash Faridi, Rashmi Virag",
-    "album": "Artist Spotlight - Yasser Desai",
-    "duration": 275399,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02cdd7bfed4d9de3821d31497a"
+    "playedAt": "2026-12-18T08:39:05.312Z",
+    "title": "Meherbaan",
+    "artist": "Shilpa Rao, Ash King, Shekhar Ravjiani, Vishal-Shekhar",
+    "album": "Bang Bang (Original Motion Picture Soundtrack)",
+    "duration": 307407,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02058494835ee23ad6104f81f2"
   },
   "projects": [
     {
@@ -551,7 +551,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 85
+      "downloads": 91
     }
   ],
   "glance": {
@@ -1501,7 +1501,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-17T22:58:57Z",
+      "pushed": "2026-12-18T04:50:53Z",
       "fork": false,
       "archived": false
     },
