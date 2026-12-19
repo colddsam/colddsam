@@ -469,15 +469,11 @@
   "topRepos": [
     {
       "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
+      "commits": 204
     },
     {
       "name": "colddsam/coldscout",
       "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -486,6 +482,10 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
@@ -1502,7 +1502,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-19T20:48:19Z",
+      "pushed": "2026-12-19T20:54:16Z",
       "fork": false,
       "archived": false
     },
