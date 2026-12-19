@@ -490,12 +490,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-18T14:44:29.584Z",
-    "title": "Meherbaan",
-    "artist": "Shilpa Rao, Ash King, Shekhar Ravjiani, Vishal-Shekhar",
-    "album": "Bang Bang (Original Motion Picture Soundtrack)",
-    "duration": 307407,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02058494835ee23ad6104f81f2"
+    "playedAt": "2026-12-18T14:46:15.813Z",
+    "title": "Maula Maula",
+    "artist": "Kunal Ganjawala, Richa Sharma",
+    "album": "Singham",
+    "duration": 244368,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02a682f3a0e5b24e8a296a6900"
   },
   "projects": [
     {
@@ -552,7 +552,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 91
+      "downloads": 99
     }
   ],
   "glance": {
@@ -1502,7 +1502,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-18T22:59:45Z",
+      "pushed": "2026-12-19T04:42:06Z",
       "fork": false,
       "archived": false
     },
