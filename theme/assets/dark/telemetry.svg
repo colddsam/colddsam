@@ -42,19 +42,19 @@
   <line class="ln" x1="48" y1="290" x2="952" y2="290" opacity="0.5"/>
   <line class="ln" x1="48" y1="150" x2="952" y2="150" opacity="0.2"/>
   <text class="m" x="952" y="142" font-size="10" letter-spacing="2" text-anchor="end">PEAK 50 / WEEK</text>
-  <g class="fade" style="animation-delay:0.9s"><path class="ink" opacity="0.12" d="M48.0 290.0 L65.4 290.0 L82.8 290.0 L100.2 231.2 L117.5 278.8 L134.9 290.0 L152.3 290.0 L169.7 234.0 L187.1 214.4 L204.5 264.8 L221.8 250.8 L239.2 262.0 L256.6 290.0 L274.0 281.6 L291.4 248.0 L308.8 228.4 L326.2 231.2 L343.5 278.8 L360.9 281.6 L378.3 239.6 L395.7 150.0 L413.1 273.2 L430.5 290.0 L447.8 284.4 L465.2 278.8 L482.6 287.2 L500.0 287.2 L517.4 290.0 L534.8 290.0 L552.2 290.0 L569.5 290.0 L586.9 290.0 L604.3 290.0 L621.7 290.0 L639.1 287.2 L656.5 290.0 L673.8 290.0 L691.2 290.0 L708.6 290.0 L726.0 290.0 L743.4 290.0 L760.8 290.0 L778.2 290.0 L795.5 290.0 L812.9 264.8 L830.3 290.0 L847.7 290.0 L865.1 155.6 L882.5 220.0 L899.8 256.4 L917.2 262.0 L934.6 290.0 L952.0 290.0 L952 290 L48 290 Z"/></g>
-  <path class="ln draw" pathLength="1" stroke-width="1.5" stroke-linejoin="round" style="animation-delay:.4s;stroke-width:1.5" d="M48.0 290.0 L65.4 290.0 L82.8 290.0 L100.2 231.2 L117.5 278.8 L134.9 290.0 L152.3 290.0 L169.7 234.0 L187.1 214.4 L204.5 264.8 L221.8 250.8 L239.2 262.0 L256.6 290.0 L274.0 281.6 L291.4 248.0 L308.8 228.4 L326.2 231.2 L343.5 278.8 L360.9 281.6 L378.3 239.6 L395.7 150.0 L413.1 273.2 L430.5 290.0 L447.8 284.4 L465.2 278.8 L482.6 287.2 L500.0 287.2 L517.4 290.0 L534.8 290.0 L552.2 290.0 L569.5 290.0 L586.9 290.0 L604.3 290.0 L621.7 290.0 L639.1 287.2 L656.5 290.0 L673.8 290.0 L691.2 290.0 L708.6 290.0 L726.0 290.0 L743.4 290.0 L760.8 290.0 L778.2 290.0 L795.5 290.0 L812.9 264.8 L830.3 290.0 L847.7 290.0 L865.1 155.6 L882.5 220.0 L899.8 256.4 L917.2 262.0 L934.6 290.0 L952.0 290.0"/>
-  <g class="fade" style="animation-delay:1.6s"><circle class="stroke ring" cx="395.7" cy="150.0" r="4"/><circle class="ink" cx="395.7" cy="150.0" r="3"/></g>
+  <g class="fade" style="animation-delay:0.9s"><path class="ink" opacity="0.12" d="M48.0 290.0 L65.4 290.0 L82.8 231.2 L100.2 278.8 L117.5 290.0 L134.9 290.0 L152.3 234.0 L169.7 214.4 L187.1 264.8 L204.5 250.8 L221.8 262.0 L239.2 290.0 L256.6 281.6 L274.0 248.0 L291.4 228.4 L308.8 231.2 L326.2 278.8 L343.5 281.6 L360.9 239.6 L378.3 150.0 L395.7 273.2 L413.1 290.0 L430.5 284.4 L447.8 278.8 L465.2 287.2 L482.6 287.2 L500.0 290.0 L517.4 290.0 L534.8 290.0 L552.2 290.0 L569.5 290.0 L586.9 290.0 L604.3 290.0 L621.7 287.2 L639.1 290.0 L656.5 290.0 L673.8 290.0 L691.2 290.0 L708.6 290.0 L726.0 290.0 L743.4 290.0 L760.8 290.0 L778.2 290.0 L795.5 264.8 L812.9 290.0 L830.3 290.0 L847.7 155.6 L865.1 220.0 L882.5 256.4 L899.8 262.0 L917.2 290.0 L934.6 290.0 L952.0 290.0 L952 290 L48 290 Z"/></g>
+  <path class="ln draw" pathLength="1" stroke-width="1.5" stroke-linejoin="round" style="animation-delay:.4s;stroke-width:1.5" d="M48.0 290.0 L65.4 290.0 L82.8 231.2 L100.2 278.8 L117.5 290.0 L134.9 290.0 L152.3 234.0 L169.7 214.4 L187.1 264.8 L204.5 250.8 L221.8 262.0 L239.2 290.0 L256.6 281.6 L274.0 248.0 L291.4 228.4 L308.8 231.2 L326.2 278.8 L343.5 281.6 L360.9 239.6 L378.3 150.0 L395.7 273.2 L413.1 290.0 L430.5 284.4 L447.8 278.8 L465.2 287.2 L482.6 287.2 L500.0 290.0 L517.4 290.0 L534.8 290.0 L552.2 290.0 L569.5 290.0 L586.9 290.0 L604.3 290.0 L621.7 287.2 L639.1 290.0 L656.5 290.0 L673.8 290.0 L691.2 290.0 L708.6 290.0 L726.0 290.0 L743.4 290.0 L760.8 290.0 L778.2 290.0 L795.5 264.8 L812.9 290.0 L830.3 290.0 L847.7 155.6 L865.1 220.0 L882.5 256.4 L899.8 262.0 L917.2 290.0 L934.6 290.0 L952.0 290.0"/>
+  <g class="fade" style="animation-delay:1.6s"><circle class="stroke ring" cx="378.3" cy="150.0" r="4"/><circle class="ink" cx="378.3" cy="150.0" r="3"/></g>
   <text class="m" x="48" y="312" font-size="10" letter-spacing="2" text-anchor="start">DEC</text>
-  <text class="m" x="169.69230769230768" y="312" font-size="10" letter-spacing="2" text-anchor="middle">FEB</text>
-  <text class="m" x="239.23076923076923" y="312" font-size="10" letter-spacing="2" text-anchor="middle">MAR</text>
-  <text class="m" x="308.7692307692308" y="312" font-size="10" letter-spacing="2" text-anchor="middle">APR</text>
-  <text class="m" x="378.30769230769226" y="312" font-size="10" letter-spacing="2" text-anchor="middle">MAY</text>
-  <text class="m" x="465.23076923076917" y="312" font-size="10" letter-spacing="2" text-anchor="middle">JUN</text>
-  <text class="m" x="534.7692307692307" y="312" font-size="10" letter-spacing="2" text-anchor="middle">JUL</text>
-  <text class="m" x="604.3076923076923" y="312" font-size="10" letter-spacing="2" text-anchor="middle">AUG</text>
-  <text class="m" x="691.2307692307692" y="312" font-size="10" letter-spacing="2" text-anchor="middle">SEP</text>
-  <text class="m" x="760.7692307692307" y="312" font-size="10" letter-spacing="2" text-anchor="middle">OCT</text>
-  <text class="m" x="847.6923076923076" y="312" font-size="10" letter-spacing="2" text-anchor="middle">NOV</text>
-  <text class="m" x="917.2307692307692" y="312" font-size="10" letter-spacing="2" text-anchor="middle">DEC</text>
+  <text class="m" x="152.3076923076923" y="312" font-size="10" letter-spacing="2" text-anchor="middle">FEB</text>
+  <text class="m" x="221.84615384615384" y="312" font-size="10" letter-spacing="2" text-anchor="middle">MAR</text>
+  <text class="m" x="291.38461538461536" y="312" font-size="10" letter-spacing="2" text-anchor="middle">APR</text>
+  <text class="m" x="360.9230769230769" y="312" font-size="10" letter-spacing="2" text-anchor="middle">MAY</text>
+  <text class="m" x="447.8461538461538" y="312" font-size="10" letter-spacing="2" text-anchor="middle">JUN</text>
+  <text class="m" x="517.3846153846154" y="312" font-size="10" letter-spacing="2" text-anchor="middle">JUL</text>
+  <text class="m" x="586.9230769230769" y="312" font-size="10" letter-spacing="2" text-anchor="middle">AUG</text>
+  <text class="m" x="673.8461538461538" y="312" font-size="10" letter-spacing="2" text-anchor="middle">SEP</text>
+  <text class="m" x="743.3846153846154" y="312" font-size="10" letter-spacing="2" text-anchor="middle">OCT</text>
+  <text class="m" x="830.3076923076923" y="312" font-size="10" letter-spacing="2" text-anchor="middle">NOV</text>
+  <text class="m" x="899.8461538461538" y="312" font-size="10" letter-spacing="2" text-anchor="middle">DEC</text>
 </svg>
