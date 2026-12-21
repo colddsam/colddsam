@@ -485,12 +485,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-19T13:54:24.272Z",
-    "title": "Tum Hi Ho Bandhu",
-    "artist": "Pritam, Neeraj Shridhar, Kavita Seth",
-    "album": "Cocktail (Original Motion Picture Soundtrack)",
-    "duration": 283693,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02347c0ed05d0fc9392c7d883e"
+    "playedAt": "2026-12-21T11:47:47.508Z",
+    "title": "Boroloker Bitilo",
+    "artist": "Fakira",
+    "album": "Boroloker Bitilo",
+    "duration": 210849,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0206b4d87ac133bd63071e8bf2"
   },
   "projects": [
     {
@@ -547,7 +547,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 96
+      "downloads": 100
     }
   ],
   "glance": {
@@ -1497,7 +1497,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-20T22:40:52Z",
+      "pushed": "2026-12-21T04:57:05Z",
       "fork": false,
       "archived": false
     },
