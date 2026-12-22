@@ -464,24 +464,24 @@
   ],
   "topRepos": [
     {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
+      "name": "colddsam/ecommerce-automation",
+      "commits": 12
     },
     {
-      "name": "colddsam/coldscout",
-      "commits": 174
+      "name": "colddsam/Device-Fault-detection",
+      "commits": 11
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
+      "name": "colddsam/Flask-API",
+      "commits": 10
     },
     {
-      "name": "colddsam/do-whatever-you-like",
-      "commits": 78
+      "name": "colddsam/FastAPI-ChatBot",
+      "commits": 8
     },
     {
-      "name": "colddsam/nextjsportfolio",
-      "commits": 46
+      "name": "colddsam/portfolioBackend",
+      "commits": 8
     }
   ],
   "spotify": {
@@ -1498,7 +1498,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-22T22:45:10Z",
+      "pushed": "2026-12-22T22:45:52Z",
       "fork": false,
       "archived": false
     },
