@@ -472,16 +472,16 @@
       "commits": 174
     },
     {
+      "name": "colddsam/POTD-solution-for-LeetCode",
+      "commits": 125
+    },
+    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
-    },
-    {
-      "name": "colddsam/portfolio",
-      "commits": 25
     }
   ],
   "spotify": {
@@ -536,19 +536,19 @@
       "name": "modeyolo",
       "version": "0.2.5",
       "summary": "ModeYOLO is a versatile Python package designed for efficient color space transformations and simplified dataset modification for deep learning applications. Seamlessly integrating into your workflow, this package empowers users to effortlessly perform diverse color operations and streamline the creation of modified datasets, enhancing the flexibility and convenience of machine learning model training processes.",
-      "downloads": 99
+      "downloads": 101
     },
     {
       "name": "localstore",
       "version": "0.2.1",
       "summary": "LocalStore is a Python library that provides various operations on a local database of products, which can be used to store and manage information about items in a local store inventory and it also give mobility to create an local API for the database. Besides this it can convert CSV file to json.",
-      "downloads": 27
+      "downloads": 29
     },
     {
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 100
+      "downloads": 102
     }
   ],
   "glance": {
@@ -1498,7 +1498,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-22T11:15:23Z",
+      "pushed": "2026-12-22T22:41:07Z",
       "fork": false,
       "archived": false
     },
