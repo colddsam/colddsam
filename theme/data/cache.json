@@ -476,16 +476,16 @@
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
-    },
-    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
@@ -552,7 +552,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 102
+      "downloads": 99
     }
   ],
   "glance": {
@@ -1502,7 +1502,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-25T23:30:37Z",
+      "pushed": "2026-12-26T05:25:10Z",
       "fork": false,
       "archived": false
     },
