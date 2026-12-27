@@ -94,13 +94,6 @@
     }
   ],
   "calendar": [
-    { "date": "2025-12-21", "count": 0 },
-    { "date": "2025-12-22", "count": 0 },
-    { "date": "2025-12-23", "count": 0 },
-    { "date": "2025-12-24", "count": 0 },
-    { "date": "2025-12-25", "count": 0 },
-    { "date": "2025-12-26", "count": 0 },
-    { "date": "2025-12-27", "count": 0 },
     { "date": "2025-12-28", "count": 0 },
     { "date": "2025-12-29", "count": 0 },
     { "date": "2025-12-30", "count": 0 },
@@ -464,7 +457,8 @@
     { "date": "2026-12-23", "count": 0 },
     { "date": "2026-12-24", "count": 0 },
     { "date": "2026-12-25", "count": 0 },
-    { "date": "2026-12-26", "count": 0 }
+    { "date": "2026-12-26", "count": 0 },
+    { "date": "2026-12-27", "count": 0 }
   ],
   "topRepos": [
     {
@@ -540,13 +534,13 @@
       "name": "modeyolo",
       "version": "0.2.5",
       "summary": "ModeYOLO is a versatile Python package designed for efficient color space transformations and simplified dataset modification for deep learning applications. Seamlessly integrating into your workflow, this package empowers users to effortlessly perform diverse color operations and streamline the creation of modified datasets, enhancing the flexibility and convenience of machine learning model training processes.",
-      "downloads": 66
+      "downloads": 61
     },
     {
       "name": "localstore",
       "version": "0.2.1",
       "summary": "LocalStore is a Python library that provides various operations on a local database of products, which can be used to store and manage information about items in a local store inventory and it also give mobility to create an local API for the database. Besides this it can convert CSV file to json.",
-      "downloads": 31
+      "downloads": 32
     },
     {
       "name": "trending-products",
@@ -1502,7 +1496,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-26T21:36:00Z",
+      "pushed": "2026-12-26T22:57:14Z",
       "fork": false,
       "archived": false
     },
