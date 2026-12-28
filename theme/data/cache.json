@@ -485,12 +485,12 @@
   ],
   "spotify": {
     "playing": false,
-    "progress": 118292,
-    "title": "Uff",
-    "artist": "Harshdeep Kaur, Benny Dayal, Vishal-Shekhar",
-    "album": "Bang Bang (Original Motion Picture Soundtrack)",
-    "duration": 272112,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02058494835ee23ad6104f81f2"
+    "playedAt": "2026-12-28T16:34:10.004Z",
+    "title": "Alfaazo",
+    "artist": "Mitraz",
+    "album": "Alfaazo",
+    "duration": 158447,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02fe67cddae9a4997f501463c3"
   },
   "projects": [
     {
