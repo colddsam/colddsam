@@ -485,12 +485,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-28T09:44:30.880Z",
-    "title": "Ek Dafaa (Chinnamma)",
-    "artist": "Arjun Kanungo, Mayur Puri",
-    "album": "Ek Dafaa (Chinnamma)",
-    "duration": 222721,
-    "cover": "https://i.scdn.co/image/ab67616d00001e026c9eb587670160afa82a4821"
+    "progress": 118292,
+    "title": "Uff",
+    "artist": "Harshdeep Kaur, Benny Dayal, Vishal-Shekhar",
+    "album": "Bang Bang (Original Motion Picture Soundtrack)",
+    "duration": 272112,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02058494835ee23ad6104f81f2"
   },
   "projects": [
     {
@@ -535,7 +535,7 @@
       "name": "modeyolo",
       "version": "0.2.5",
       "summary": "ModeYOLO is a versatile Python package designed for efficient color space transformations and simplified dataset modification for deep learning applications. Seamlessly integrating into your workflow, this package empowers users to effortlessly perform diverse color operations and streamline the creation of modified datasets, enhancing the flexibility and convenience of machine learning model training processes.",
-      "downloads": 61
+      "downloads": 59
     },
     {
       "name": "localstore",
@@ -547,7 +547,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 104
+      "downloads": 103
     }
   ],
   "glance": {
@@ -1497,7 +1497,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-27T23:09:04Z",
+      "pushed": "2026-12-28T10:13:24Z",
       "fork": false,
       "archived": false
     },
