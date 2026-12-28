@@ -484,13 +484,13 @@
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 6502,
-    "title": "Dilhaara",
-    "artist": "OutStation",
-    "album": "You Are Now Heading: OutStation",
-    "duration": 149819,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02526cfac8f8611e98b178cefa"
+    "playing": false,
+    "playedAt": "2026-12-28T09:44:30.880Z",
+    "title": "Ek Dafaa (Chinnamma)",
+    "artist": "Arjun Kanungo, Mayur Puri",
+    "album": "Ek Dafaa (Chinnamma)",
+    "duration": 222721,
+    "cover": "https://i.scdn.co/image/ab67616d00001e026c9eb587670160afa82a4821"
   },
   "projects": [
     {
