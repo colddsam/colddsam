@@ -458,7 +458,8 @@
     { "date": "2026-12-24", "count": 0 },
     { "date": "2026-12-25", "count": 0 },
     { "date": "2026-12-26", "count": 0 },
-    { "date": "2026-12-27", "count": 0 }
+    { "date": "2026-12-27", "count": 0 },
+    { "date": "2026-12-28", "count": 0 }
   ],
   "topRepos": [
     {
@@ -470,26 +471,26 @@
       "commits": 174
     },
     {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 125
-    },
-    {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
-    "playing": false,
-    "playedAt": "2026-12-27T08:44:40.427Z",
-    "title": "Gulbahar",
-    "artist": "Ishaan, Shuvendu Das Shuvo",
-    "album": "Gulbahar",
-    "duration": 252040,
-    "cover": "https://i.scdn.co/image/ab67616d00001e021c9f5ae13344d60e1881838d"
+    "playing": true,
+    "progress": 6502,
+    "title": "Dilhaara",
+    "artist": "OutStation",
+    "album": "You Are Now Heading: OutStation",
+    "duration": 149819,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02526cfac8f8611e98b178cefa"
   },
   "projects": [
     {
@@ -1496,7 +1497,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-27T22:00:07Z",
+      "pushed": "2026-12-27T23:09:04Z",
       "fork": false,
       "archived": false
     },
