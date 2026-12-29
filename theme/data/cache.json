@@ -1,6 +1,20 @@
 {
   "activity": [
     {
+      "id": "31687362300",
+      "repo": "colddsam/Aether-Website",
+      "kind": "CREATE",
+      "text": "Created branch main in colddsam/Aether-Website",
+      "url": "https://github.com/colddsam/Aether-Website"
+    },
+    {
+      "id": "25257265400",
+      "repo": "colddsam/Aether",
+      "kind": "RELEASE",
+      "text": "Released v0.1.0 in colddsam/Aether",
+      "url": "https://github.com/colddsam/Aether/releases/tag/v0.1.0"
+    },
+    {
       "id": "29128584811",
       "repo": "colddsam/mine-folio",
       "kind": "PUSH",
@@ -51,20 +65,6 @@
     },
     {
       "id": "28660403223",
-      "repo": "colddsam/do-whatever-you-like",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/do-whatever-you-like",
-      "url": "https://github.com/colddsam/do-whatever-you-like/commits"
-    },
-    {
-      "id": "28573322528",
-      "repo": "colddsam/do-whatever-you-like",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/do-whatever-you-like",
-      "url": "https://github.com/colddsam/do-whatever-you-like/commits"
-    },
-    {
-      "id": "28471036309",
       "repo": "colddsam/do-whatever-you-like",
       "kind": "PUSH",
       "text": "Pushed to colddsam/do-whatever-you-like",
@@ -459,39 +459,39 @@
     { "date": "2026-12-25", "count": 0 },
     { "date": "2026-12-26", "count": 0 },
     { "date": "2026-12-27", "count": 0 },
-    { "date": "2026-12-28", "count": 0 },
-    { "date": "2026-12-29", "count": 0 }
+    { "date": "2026-12-28", "count": 3 },
+    { "date": "2026-12-29", "count": 14 }
   ],
   "topRepos": [
-    {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 204
-    },
-    {
-      "name": "colddsam/coldscout",
-      "commits": 174
-    },
     {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
-      "name": "colddsam/nextjsportfolio",
-      "commits": 46
+      "name": "colddsam/coldscout",
+      "commits": 34
     },
     {
       "name": "colddsam/portfolio",
       "commits": 25
+    },
+    {
+      "name": "colddsam/ecommerce-automation",
+      "commits": 23
+    },
+    {
+      "name": "colddsam/Blog-Automation",
+      "commits": 18
     }
   ],
   "spotify": {
     "playing": false,
-    "progress": 52369,
-    "title": "Experience (Slowed)",
-    "artist": "noel.smt",
-    "album": "Experience (Slowed)",
-    "duration": 146591,
-    "cover": "https://i.scdn.co/image/ab67616d00001e022cc57000b360012dddaffb0c"
+    "playedAt": "2026-12-29T14:01:56.465Z",
+    "title": "Ek Dafaa (Chinnamma)",
+    "artist": "Arjun Kanungo, Mayur Puri",
+    "album": "Ek Dafaa (Chinnamma)",
+    "duration": 222721,
+    "cover": "https://i.scdn.co/image/ab67616d00001e026c9eb587670160afa82a4821"
   },
   "projects": [
     {
@@ -548,17 +548,73 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 103
+      "downloads": 106
     }
   ],
   "glance": {
     "created": "2021-09-10T19:28:11Z",
     "followers": 5,
-    "repos": 59,
+    "repos": 61,
     "stars": 11,
-    "forks": 12
+    "forks": 13
   },
   "repos": [
+    {
+      "full": "colddsam/Aether-Website",
+      "name": "Aether-Website",
+      "description": "Official product website, documentation, and release hub for Aether Engine — a modular, cross-platform Rust game engine and editor built on wgpu. Built with Next.js, React, TypeScript, and Tailwind CSS.",
+      "homepage": "https://aether.colddsam.com/",
+      "language": "TypeScript",
+      "topics": [
+        "aether-engine",
+        "documentation",
+        "game-engine",
+        "nextjs",
+        "product-website",
+        "react",
+        "rust",
+        "tailwindcss",
+        "typescript",
+        "wgpu"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "created": "2026-12-29T05:29:10Z",
+      "pushed": "2026-12-29T06:04:09Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full": "colddsam/Aether",
+      "name": "Aether",
+      "description": "Modular cross-platform Rust game engine & wgpu editor with a 3D studio, GPU-driven renderer, 3DGS, physics, Rhai scripting, VM testing, and native MCP server.",
+      "homepage": "https://aether.colddsam.com/",
+      "language": "Rust",
+      "topics": [
+        "3d-engine",
+        "3d-modeling",
+        "cross-platform",
+        "ecs",
+        "egui",
+        "game-editor",
+        "game-engine",
+        "gaussian-splatting",
+        "mcp",
+        "mcp-server",
+        "physics-engine",
+        "rhai",
+        "rust",
+        "wasm",
+        "webgpu",
+        "wgpu"
+      ],
+      "stars": 0,
+      "forks": 1,
+      "created": "2026-12-29T04:12:48Z",
+      "pushed": "2026-12-29T11:49:16Z",
+      "fork": false,
+      "archived": false
+    },
     {
       "full": "colddsam/mine-folio",
       "name": "mine-folio",
@@ -1498,7 +1554,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-29T01:38:55Z",
+      "pushed": "2026-12-29T12:16:21Z",
       "fork": false,
       "archived": false
     },
