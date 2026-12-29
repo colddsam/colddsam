@@ -486,12 +486,12 @@
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2026-12-28T16:34:10.004Z",
-    "title": "Alfaazo",
-    "artist": "Mitraz",
-    "album": "Alfaazo",
-    "duration": 158447,
-    "cover": "https://i.scdn.co/image/ab67616d00001e02fe67cddae9a4997f501463c3"
+    "progress": 52369,
+    "title": "Experience (Slowed)",
+    "artist": "noel.smt",
+    "album": "Experience (Slowed)",
+    "duration": 146591,
+    "cover": "https://i.scdn.co/image/ab67616d00001e022cc57000b360012dddaffb0c"
   },
   "projects": [
     {
