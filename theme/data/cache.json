@@ -1,6 +1,20 @@
 {
   "activity": [
     {
+      "id": "31731060908",
+      "repo": "colddsam/Aether",
+      "kind": "PUSH",
+      "text": "Pushed to colddsam/Aether",
+      "url": "https://github.com/colddsam/Aether/commits"
+    },
+    {
+      "id": "31699646073",
+      "repo": "colddsam/Aether",
+      "kind": "PUSH",
+      "text": "Pushed to colddsam/Aether",
+      "url": "https://github.com/colddsam/Aether/commits"
+    },
+    {
       "id": "31687362300",
       "repo": "colddsam/Aether-Website",
       "kind": "CREATE",
@@ -51,20 +65,6 @@
     },
     {
       "id": "28704808955",
-      "repo": "colddsam/do-whatever-you-like",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/do-whatever-you-like",
-      "url": "https://github.com/colddsam/do-whatever-you-like/commits"
-    },
-    {
-      "id": "28695053123",
-      "repo": "colddsam/do-whatever-you-like",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/do-whatever-you-like",
-      "url": "https://github.com/colddsam/do-whatever-you-like/commits"
-    },
-    {
-      "id": "28660403223",
       "repo": "colddsam/do-whatever-you-like",
       "kind": "PUSH",
       "text": "Pushed to colddsam/do-whatever-you-like",
@@ -460,28 +460,28 @@
     { "date": "2026-12-26", "count": 0 },
     { "date": "2026-12-27", "count": 0 },
     { "date": "2026-12-28", "count": 3 },
-    { "date": "2026-12-29", "count": 14 }
+    { "date": "2026-12-29", "count": 15 }
   ],
   "topRepos": [
+    {
+      "name": "colddsam/POTD-solution-for-GFG",
+      "commits": 276
+    },
+    {
+      "name": "colddsam/coldscout",
+      "commits": 174
+    },
     {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
-      "name": "colddsam/coldscout",
-      "commits": 34
+      "name": "colddsam/nextjsportfolio",
+      "commits": 46
     },
     {
       "name": "colddsam/portfolio",
       "commits": 25
-    },
-    {
-      "name": "colddsam/ecommerce-automation",
-      "commits": 23
-    },
-    {
-      "name": "colddsam/Blog-Automation",
-      "commits": 18
     }
   ],
   "spotify": {
@@ -611,7 +611,7 @@
       "stars": 0,
       "forks": 1,
       "created": "2026-12-29T04:12:48Z",
-      "pushed": "2026-12-29T11:49:16Z",
+      "pushed": "2026-12-29T16:27:44Z",
       "fork": false,
       "archived": false
     },
@@ -1554,7 +1554,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-29T12:16:21Z",
+      "pushed": "2026-12-29T22:58:43Z",
       "fork": false,
       "archived": false
     },
