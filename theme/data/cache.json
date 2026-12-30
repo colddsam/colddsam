@@ -461,20 +461,16 @@
     { "date": "2026-12-27", "count": 0 },
     { "date": "2026-12-28", "count": 3 },
     { "date": "2026-12-29", "count": 15 },
-    { "date": "2026-12-30", "count": 1 }
+    { "date": "2026-12-30", "count": 2 }
   ],
   "topRepos": [
     {
       "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
+      "commits": 186
     },
     {
       "name": "colddsam/coldscout",
       "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 108
     },
     {
       "name": "colddsam/do-whatever-you-like",
@@ -483,16 +479,20 @@
     {
       "name": "colddsam/nextjsportfolio",
       "commits": 46
+    },
+    {
+      "name": "colddsam/portfolio",
+      "commits": 25
     }
   ],
   "spotify": {
-    "playing": true,
-    "progress": 335576,
-    "title": "Titli",
-    "artist": "Vishal-Shekhar, Chinmayi, Gopi Sundar, Amitabh Bhattacharya, Charulatha Mani, Madhumitha Mani",
-    "album": "Chennai Express",
-    "duration": 350617,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0294c54b0918e86cb477b594f4"
+    "playing": false,
+    "playedAt": "2026-12-30T13:08:04.461Z",
+    "title": "Intentions (feat. Quavo)",
+    "artist": "Justin Bieber, Quavo",
+    "album": "Changes",
+    "duration": 212866,
+    "cover": "https://i.scdn.co/image/ab67616d00001e027fe4a82a08c4f0decbeddbc6"
   },
   "projects": [
     {
@@ -549,7 +549,7 @@
       "name": "trending-products",
       "version": "1.0.3",
       "summary": "A Node.js module to fetch trending products from Amazon and related queries using Google Trends.",
-      "downloads": 106
+      "downloads": 108
     }
   ],
   "glance": {
@@ -612,7 +612,7 @@
       "stars": 0,
       "forks": 1,
       "created": "2026-12-29T04:12:48Z",
-      "pushed": "2026-12-30T04:45:21Z",
+      "pushed": "2026-12-30T10:04:59Z",
       "fork": false,
       "archived": false
     },
@@ -1555,7 +1555,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2026-12-30T00:55:57Z",
+      "pushed": "2026-12-30T08:32:06Z",
       "fork": false,
       "archived": false
     },
