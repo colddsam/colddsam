@@ -487,13 +487,13 @@
     }
   ],
   "spotify": {
-    "playing": false,
-    "playedAt": "2026-12-30T15:56:30.558Z",
-    "title": "Wrapped Around Your Finger",
-    "artist": "Post Malone",
-    "album": "Twelve Carat Toothache",
-    "duration": 193565,
-    "cover": "https://i.scdn.co/image/ab67616d00001e0234362676667a4322838ccc97"
+    "playing": true,
+    "progress": 163467,
+    "title": "Self Love (Spider-Man: Across the Spider-Verse) (Metro Boomin & Coi Leray)",
+    "artist": "Metro Boomin, Coi Leray",
+    "album": "METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)",
+    "duration": 189466,
+    "cover": "https://i.scdn.co/image/ab67616d00001e026ed9aef791159496b286179f"
   },
   "projects": [
     {
