@@ -487,13 +487,13 @@
     }
   ],
   "spotify": {
-    "playing": false,
-    "playedAt": "2026-12-31T12:03:42.901Z",
-    "title": "Self Love (Spider-Man: Across the Spider-Verse) (Metro Boomin & Coi Leray)",
-    "artist": "Metro Boomin, Coi Leray",
-    "album": "METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)",
-    "duration": 189466,
-    "cover": "https://i.scdn.co/image/ab67616d00001e026ed9aef791159496b286179f"
+    "playing": true,
+    "progress": 136265,
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "album": "Dream Your Life Away (Deluxe Edition)",
+    "duration": 204280,
+    "cover": "https://i.scdn.co/image/ab67616d00001e0205d081cbdc2f67d37a364d63"
   },
   "projects": [
     {
