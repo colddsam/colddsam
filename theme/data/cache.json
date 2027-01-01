@@ -1,6 +1,20 @@
 {
   "activity": [
     {
+      "id": "32040862958",
+      "repo": "colddsam/Aether",
+      "kind": "PUSH",
+      "text": "Pushed to colddsam/Aether",
+      "url": "https://github.com/colddsam/Aether/commits"
+    },
+    {
+      "id": "32011895608",
+      "repo": "colddsam/Aether",
+      "kind": "PUSH",
+      "text": "Pushed to colddsam/Aether",
+      "url": "https://github.com/colddsam/Aether/commits"
+    },
+    {
       "id": "31895860507",
       "repo": "colddsam/Aether",
       "kind": "PUSH",
@@ -55,20 +69,6 @@
       "kind": "RELEASE",
       "text": "Released v0.1.0 in colddsam/Aether",
       "url": "https://github.com/colddsam/Aether/releases/tag/v0.1.0"
-    },
-    {
-      "id": "29128584811",
-      "repo": "colddsam/mine-folio",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/mine-folio",
-      "url": "https://github.com/colddsam/mine-folio/commits"
-    },
-    {
-      "id": "29100101025",
-      "repo": "colddsam/mine-folio",
-      "kind": "PUSH",
-      "text": "Pushed to colddsam/mine-folio",
-      "url": "https://github.com/colddsam/mine-folio/commits"
     }
   ],
   "posts": [
@@ -463,38 +463,38 @@
     { "date": "2026-12-29", "count": 15 },
     { "date": "2026-12-30", "count": 2 },
     { "date": "2026-12-31", "count": 2 },
-    { "date": "2027-01-01", "count": 0 }
+    { "date": "2027-01-01", "count": 4 }
   ],
   "topRepos": [
-    {
-      "name": "colddsam/POTD-solution-for-GFG",
-      "commits": 276
-    },
-    {
-      "name": "colddsam/coldscout",
-      "commits": 174
-    },
-    {
-      "name": "colddsam/POTD-solution-for-LeetCode",
-      "commits": 105
-    },
     {
       "name": "colddsam/do-whatever-you-like",
       "commits": 78
     },
     {
-      "name": "colddsam/nextjsportfolio",
-      "commits": 46
+      "name": "colddsam/portfolio",
+      "commits": 25
+    },
+    {
+      "name": "colddsam/coldscout",
+      "commits": 25
+    },
+    {
+      "name": "colddsam/ecommerce-automation",
+      "commits": 23
+    },
+    {
+      "name": "colddsam/Aether",
+      "commits": 22
     }
   ],
   "spotify": {
     "playing": false,
-    "playedAt": "2027-01-01T08:56:18.920Z",
-    "title": "Roses",
-    "artist": "The Chainsmokers, ROZES",
-    "album": "Roses",
-    "duration": 226738,
-    "cover": "https://i.scdn.co/image/ab67616d00001e028d2cfad007b9431f48aef135"
+    "playedAt": "2027-01-01T12:23:00.630Z",
+    "title": "Holy (feat. Chance The Rapper)",
+    "artist": "Justin Bieber, Chance the Rapper",
+    "album": "Justice",
+    "duration": 212093,
+    "cover": "https://i.scdn.co/image/ab67616d00001e02e6f407c7f3a0ec98845e4431"
   },
   "projects": [
     {
@@ -614,7 +614,7 @@
       "stars": 0,
       "forks": 1,
       "created": "2026-12-29T04:12:48Z",
-      "pushed": "2026-12-31T05:03:08Z",
+      "pushed": "2027-01-01T11:42:35Z",
       "fork": false,
       "archived": false
     },
@@ -1557,7 +1557,7 @@
       "stars": 2,
       "forks": 0,
       "created": "2023-01-17T05:58:58Z",
-      "pushed": "2027-01-01T00:53:02Z",
+      "pushed": "2027-01-01T09:33:07Z",
       "fork": false,
       "archived": false
     },
